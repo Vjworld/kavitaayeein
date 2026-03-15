@@ -3,7 +3,7 @@ import { cors } from 'hono/cors';
 import { serveStatic } from 'hono/cloudflare-workers';
 import type { Env } from './lib/types';
 import { verifyToken, extractToken } from './lib/auth';
-import { getTranslation, type Language } from './lib/i18n';
+import { t, type Language } from './lib/i18n';
 
 // Import routes
 import auth from './routes/auth';
